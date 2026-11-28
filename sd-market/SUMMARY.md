@@ -14,3 +14,4 @@
 * [San Diego Black Friday cleaning plan: deep first clean at the standard price](san-diego-black-friday-cleaning-plan-deep-first-clean-at-the-standard-price.md)
 * [Free steam cleaning with recurring service this Black Friday in San Diego](free-steam-cleaning-with-recurring-service-this-black-friday-in-san-diego.md)
 * [Bravo Maids Black Friday week: four perks on a new recurring plan](bravo-maids-black-friday-week-four-perks-on-a-new-recurring-plan.md)
+* [Hosting this weekend? The San Diego Black Friday cleaning offer](hosting-this-weekend-the-san-diego-black-friday-cleaning-offer.md)
