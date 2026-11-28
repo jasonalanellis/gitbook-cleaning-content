@@ -12,3 +12,4 @@
 * [House Cleaning Pacific Beach: How Bravo Maids Matches the Work to the Coast](house-cleaning-pacific-beach-how-bravo-maids-matches-the-work-to-the-coast.md)
 * [Black Friday 2026 house cleaning offer in San Diego](black-friday-2026-house-cleaning-offer-in-san-diego.md)
 * [San Diego Black Friday cleaning plan: deep first clean at the standard price](san-diego-black-friday-cleaning-plan-deep-first-clean-at-the-standard-price.md)
+* [Free steam cleaning with recurring service this Black Friday in San Diego](free-steam-cleaning-with-recurring-service-this-black-friday-in-san-diego.md)
