@@ -18,3 +18,4 @@
 * [No price increases through 2027: Bravo Maids Black Friday plan](no-price-increases-through-2027-bravo-maids-black-friday-plan.md)
 * [Last days of the Bravo Maids Black Friday offer in San Diego](last-days-of-the-bravo-maids-black-friday-offer-in-san-diego.md)
 * [A deep first clean billed as standard: San Diego Black Friday 2026](a-deep-first-clean-billed-as-standard-san-diego-black-friday-2026.md)
+* [Black Friday recurring cleaning in San Diego, explained](black-friday-recurring-cleaning-in-san-diego-explained.md)
