@@ -16,3 +16,4 @@
 * [Bravo Maids Black Friday week: four perks on a new recurring plan](bravo-maids-black-friday-week-four-perks-on-a-new-recurring-plan.md)
 * [Hosting this weekend? The San Diego Black Friday cleaning offer](hosting-this-weekend-the-san-diego-black-friday-cleaning-offer.md)
 * [No price increases through 2027: Bravo Maids Black Friday plan](no-price-increases-through-2027-bravo-maids-black-friday-plan.md)
+* [Last days of the Bravo Maids Black Friday offer in San Diego](last-days-of-the-bravo-maids-black-friday-offer-in-san-diego.md)
