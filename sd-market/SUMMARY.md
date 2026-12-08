@@ -19,3 +19,4 @@
 * [Last days of the Bravo Maids Black Friday offer in San Diego](last-days-of-the-bravo-maids-black-friday-offer-in-san-diego.md)
 * [A deep first clean billed as standard: San Diego Black Friday 2026](a-deep-first-clean-billed-as-standard-san-diego-black-friday-2026.md)
 * [Black Friday recurring cleaning in San Diego, explained](black-friday-recurring-cleaning-in-san-diego-explained.md)
+* [How Often Should You Clean a Point Loma Home? A Practical Schedule](how-often-should-you-clean-a-point-loma-home-a-practical-schedule.md)
