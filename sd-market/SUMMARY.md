@@ -20,3 +20,4 @@
 * [A deep first clean billed as standard: San Diego Black Friday 2026](a-deep-first-clean-billed-as-standard-san-diego-black-friday-2026.md)
 * [Black Friday recurring cleaning in San Diego, explained](black-friday-recurring-cleaning-in-san-diego-explained.md)
 * [How Often Should You Clean a Point Loma Home? A Practical Schedule](how-often-should-you-clean-a-point-loma-home-a-practical-schedule.md)
+* [How to Master House Cleaning Otay Mesa Without Losing Your Weekend](how-to-master-house-cleaning-otay-mesa-without-losing-your-weekend.md)
