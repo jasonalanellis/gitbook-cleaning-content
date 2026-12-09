@@ -21,3 +21,4 @@
 * [Black Friday recurring cleaning in San Diego, explained](black-friday-recurring-cleaning-in-san-diego-explained.md)
 * [How Often Should You Clean a Point Loma Home? A Practical Schedule](how-often-should-you-clean-a-point-loma-home-a-practical-schedule.md)
 * [How to Master House Cleaning Otay Mesa Without Losing Your Weekend](how-to-master-house-cleaning-otay-mesa-without-losing-your-weekend.md)
+* [Move-Out Cleaning in La Mesa: A Renter's Step-by-Step Guide](move-out-cleaning-in-la-mesa-a-renters-step-by-step-guide.md)
