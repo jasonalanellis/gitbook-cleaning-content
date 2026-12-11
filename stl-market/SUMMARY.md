@@ -14,3 +14,4 @@
 * [How to Handle a Rush Move Out Cleaning Chesterfield Mo Without Losing Your Mind](how-to-handle-a-rush-move-out-cleaning-chesterfield-mo-without-losing-your-mind.md)
 * [Room-by-Room Cleaning Checklist for Large Homes](room-by-room-cleaning-checklist-for-large-homes.md)
 * [Build a Cleaning Schedule That Fits Your Kirkwood Family's Life](build-a-cleaning-schedule-that-fits-your-kirkwood-familys-life.md)
+* [How to Prepare Your Clayton Home for Deep Cleaning](how-to-prepare-your-clayton-home-for-deep-cleaning.md)
