@@ -23,3 +23,4 @@
 * [How to Master House Cleaning Otay Mesa Without Losing Your Weekend](how-to-master-house-cleaning-otay-mesa-without-losing-your-weekend.md)
 * [Move-Out Cleaning in La Mesa: A Renter's Step-by-Step Guide](move-out-cleaning-in-la-mesa-a-renters-step-by-step-guide.md)
 * [How to Prepare Your La Mesa Home for a Deep Clean](how-to-prepare-your-la-mesa-home-for-a-deep-clean.md)
+* [Pet Hair & Dirt: A La Mesa Owner's Clean Home Guide](pet-hair-dirt-a-la-mesa-owners-clean-home-guide.md)
