@@ -26,3 +26,4 @@
 * [Pet Hair & Dirt: A La Mesa Owner's Clean Home Guide](pet-hair-dirt-a-la-mesa-owners-clean-home-guide.md)
 * [Weekly vs. Biweekly Cleaning: Which Schedule Fits Your La Jolla Home?](weekly-vs-biweekly-cleaning-which-schedule-fits-your-la-jolla-home.md)
 * [Pacific Beach Move-Out Cleaning: Room-by-Room Guide](pacific-beach-move-out-cleaning-room-by-room-guide.md)
+* [Coronado PCS Move-Out: Prep & Cleaning Checklist](coronado-pcs-move-out-prep-cleaning-checklist.md)
