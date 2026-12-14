@@ -17,3 +17,4 @@
 * [How to Prepare Your Clayton Home for Deep Cleaning](how-to-prepare-your-clayton-home-for-deep-cleaning.md)
 * [Reduce Allergens in Your Webster Groves Home](reduce-allergens-in-your-webster-groves-home.md)
 * [Keep Your Chesterfield Home Clean Between Professional Visits](keep-your-chesterfield-home-clean-between-professional-visits.md)
+* [Pet Cleaning Hacks for Chesterfield Homes](pet-cleaning-hacks-for-chesterfield-homes.md)
